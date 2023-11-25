@@ -7,4 +7,4 @@ If you discover a topic that isn't covered here that you need, please reach out 
 ---
 
 # Table of Contents
-- Adding News Content
+- [Adding News Content](https://github.com/apptainer/apptainer.org/wiki/Adding-News-Content)
